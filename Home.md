@@ -10,7 +10,9 @@ En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Cl
 
 [Generar una estructura de sitio utilizando Boostrap - Parte 3](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-3) Se solicita al modelo que genere el archivo index.html para iniciar el frontend utilizando el framework bootstrap
 
-[Guía implementación VSC + NodeJS - Parte 4](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-4:) Solicitud de una guía de Implementación del código utilizando Visual Studio Code y Node JS
+[Guía implementación VSC + NodeJS - Parte 4:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-4:) Solicitud de una guía de Implementación del código utilizando Visual Studio Code y Node JS
 
 
-[Persistencia de Datos -Ms SQL Server](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-5:) Se solicita al modelo una estructura de datos para mantener diferentes aspectos del negocio, obteniendo un modelo relacional, con los scripts necesarios para la creación de las tablas.
+[Persistencia de Datos -Ms SQL Server - Parte 5:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-5:) Se solicita al modelo una estructura de datos para mantener diferentes aspectos del negocio, obteniendo un modelo relacional, con los scripts necesarios para la creación de las tablas.
+
+[Generar datos ficticios en la BD -Parte 6](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-6:) Se solicita al modelo generar scripts para completar las tablas con datos ficticios de productos, el modelo propone generar scripts para automatizar la tarea.
