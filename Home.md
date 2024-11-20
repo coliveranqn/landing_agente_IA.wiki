@@ -8,6 +8,6 @@ En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Cl
 [Prompting landing page - Parte 2:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-2)Se solicita el código para la integración de un asistente virtual utilizando websocket para consumir un servicio desde el servidor backend.
 
 
-[Generar una estructura de sitio utilizando Boostrap](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-3) Se solicita al modelo que genere el archivo index.html para iniciar el frontend utilizando el framework bootstrap
+[Generar una estructura de sitio utilizando Boostrap - Parte 3](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-3) Se solicita al modelo que genere el archivo index.html para iniciar el frontend utilizando el framework bootstrap
 
-[Guía implementación VSC + NodeJS](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-4:) Solicitud de una guía de Implementación del código utilizando Visual Studio Code y Node JS
+[Guía implementación VSC + NodeJS - Parte 4](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-4:) Solicitud de una guía de Implementación del código utilizando Visual Studio Code y Node JS
