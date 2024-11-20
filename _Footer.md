@@ -1,4 +1,1 @@
-* Romina Rodriguez
-* Gabriel Pignataro
-* Darío Benuzzi
-* Carlos Olivera
+* Grupo 5: Romina Rodriguez / Gabriel Pignataro / Darío Benuzzi / Carlos Olivera
