@@ -18,5 +18,5 @@ En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Cl
 
 [Cambio de framework a NodeJS + NextJs - Parte 7 ](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-7) Se vuelve a reformular el prompt para solicitar al modelo que lo genere para utilizar NextJS en lugar de Boostrap. Se toma en consideración todo el código generado por el modelo y se adecúa para la interconexión entre backend, frontend y un chatbot en la landing page que funciona conectado al modelo BART de MISTRAL AI, el cual se puede visualizar y descargar de [aquí](https://github.com/coliveranqn/landing_agente_IA/tree/master).
 
-![LandingTop](https://drive.google.com/file/d/1qET03jDr_ni8PVnr5IohYzPjSXHgH3wZ/view?usp=drive_link)
-![Landing Footer](https://drive.google.com/file/d/1N_ywscUtBxJfYpM_lyldkaX2XPGJj5un/view?usp=drive_link)
+[LandingTop](https://drive.google.com/file/d/1qET03jDr_ni8PVnr5IohYzPjSXHgH3wZ/view?usp=drive_link)
+[Landing Footer](https://drive.google.com/file/d/1N_ywscUtBxJfYpM_lyldkaX2XPGJj5un/view?usp=drive_link)
