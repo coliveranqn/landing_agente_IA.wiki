@@ -8,4 +8,4 @@ En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Cl
 [Prompting landing page - Parte 2:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-2)Se solicita el código para la integración de un asistente virtual utilizando websocket para consumir un servicio desde el servidor backend.
 
 
-necesito que me generes la estructura del index.html para iniciar el frontend
+[Generar una estructura de sitio utilizando Boostrap](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-3)necesito que me generes la estructura del index.html para iniciar el frontend.
