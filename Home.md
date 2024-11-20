@@ -3,6 +3,6 @@
 En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Claude, Mistral, ChatGPT-Omni, Gemini, entre otros, para la creación de una landing page de una empresa ficticia de venta de calzado, cuya Estrategia de Marketing,  Modelo de Negocio  _(Modelo Canvas)_, Manual de Marca _(Fuentes, Imagenes, Papeleria, Packaging)_ y Marco Legal _(Términos y Condiciones)_ , fueron también generados utilizando éstas herramientas.
 
 
-[Prompting para Landing Page - Parte 1](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompts-IA) En esta sección se encuentra el prompt utilizado para dar contexto al modelo, el cual entrega el código fuente para el desarrollo con perspectiva Fullstack, escribiendo tanto el código para el backend como el frontend y para un asistente virtual.
+[Prompting para Landing Page - Parte 1:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompts-IA) En esta sección se encuentra el prompt utilizado para dar contexto al modelo, el cual entrega el código fuente para el desarrollo con perspectiva Fullstack, escribiendo tanto el código para el backend como el frontend y para un asistente virtual.
 
-[Prompting landing page - Parte 2](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-2)Se solicita el código para la integración de un asistente virtual utilizando websocket para consumir un servicio desde el servidor backend.
+[Prompting landing page - Parte 2:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompt-IA-%E2%80%90-Parte-2)Se solicita el código para la integración de un asistente virtual utilizando websocket para consumir un servicio desde el servidor backend.
