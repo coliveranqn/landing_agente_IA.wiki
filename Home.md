@@ -1,5 +1,5 @@
 # Documentación Trabajo Final 
-## Curso de la UB - IA Aplicada a los Negocios.
+## Curso de la UB - IA Aplicada a los Negocios -  2°Sem. 2024
 En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Claude, Mistral, ChatGPT-Omni, Gemini, entre otros, para la creación de una landing page de una empresa ficticia de venta de calzado, cuya Estrategia de Marketing,  Modelo de Negocio  _(Modelo Canvas)_, Manual de Marca _(Fuentes, Imagenes, Papeleria, Packaging)_ y Marco Legal _(Términos y Condiciones)_ , fueron también generados utilizando éstas herramientas.
 
 
