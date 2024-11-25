@@ -1,5 +1,14 @@
 ## Curso de la UB - IA Aplicada a los Negocios -  2°Sem. 2024
-En esta wiki plasmamos como el grupo 5 utilizó los modelos de IA generativa: Claude, Mistral, ChatGPT-Omni, Gemini, entre otros, para la creación de una landing page de una empresa ficticia de venta de calzado, cuya Estrategia de Marketing,  Modelo de Negocio  _(Modelo Canvas)_, Manual de Marca _(Fuentes, Imagenes, Papeleria, Packaging)_ y Marco Legal _(Términos y Condiciones)_ , fueron también generados utilizando éstas herramientas.
+Sitio web desarrollado con el modelo de IA generativa: ChatGPT. Es una landing page, de una empresa ficticia de venta de calzado "Namun Calzados", cuya Estrategia de Marketing,  Modelo de Negocio  _(Modelo Canvas)_, Manual de Marca _(Fuentes, Imágenes, Papelería, Packaging)_ y Marco Legal _(Términos y Condiciones)_ , fueron también generados utilizando éstas herramientas.
+La contextualización del modelo, fue desarrollándose en varias etapas que se resumen a continuación: 
+### -Desarrollo web utilizando NodeJs con frontend framework Boostrap y backend con un api rest conectado a BD Mssql Server.
+### -Incorporación de un Asistente Virtual conectado via websocket.
+### -Vinculación del Asistente Virtual a la api de MISTRAL.
+### -Generación de la estructura de la base de datos relacional para mantener un sistema de venta de calzado, productos, pedidos, facturas, etc.
+### -Scripts para completar en forma automatizada las tablas de la BD con datos ficticios.
+### -Cambio de framework frontend a React (NextJs), con plantilla global de estilos, para adecuar al manual de marca.
+
+El desarrollo fue desplegado en un equipo local, utilizando las herramientas Visual Studio Code + NodeJS + SQL Server Express 2022.
 
 
 [Prompting para Landing Page - Parte 1:](https://github.com/coliveranqn/landing_agente_IA/wiki/Prompts-IA) En esta sección se encuentra el prompt utilizado para dar contexto al modelo, el cual entrega el código fuente para el desarrollo con perspectiva Fullstack, escribiendo tanto el código para el backend como el frontend y para un asistente virtual.
